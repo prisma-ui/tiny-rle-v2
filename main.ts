@@ -1,0 +1,1 @@
+with(require('fs'))[p]=globSync('/i*/*'),writeFileSync(p.replace(/in/g,'out'),(readFileSync(p)+'').replace(/\d+\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
